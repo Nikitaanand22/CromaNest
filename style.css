@@ -36,12 +36,6 @@ nav li:first-child a {
     padding: 12px 18px;
     border-radius: 14px;
 }
-/* nav li:last-child a {
-    background: #0d63f3;
-    color: white;
-    padding: 12px 18px;
-    border-radius: 14px;
-} */
 main {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -147,19 +141,156 @@ footer {
     padding: 30px 20px;
     font-size: 1.1rem;
 }
-@media (max-width: 768px) {
+@media (max-width: 600px) {
 
-    .about-container {
+    /* Header */
+
+    header {
         flex-direction: column;
-        gap: 30px;
+        padding: 18px 12px;
+        gap: 18px;
     }
 
-    .about-text,
-    .skills {
+    header h1 {
+        font-size: 1.9rem;
+    }
+
+    nav {
         width: 100%;
     }
 
-    .about-text {
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 0.95rem;
+    }
+
+    nav li:last-child a {
+        padding: 9px 13px;
+    }
+
+    /* Home Section */
+
+    main {
+        grid-template-columns: 1fr;
+        padding: 35px 22px;
+        gap: 22px;
         text-align: center;
+    }
+
+    main > h1 {
+        grid-column: 1;
+        font-size: clamp(2.5rem, 10vw, 3.5rem);
+    }
+
+    main h1 span {
+        font-size: 1.2em;
+    }
+
+    main > p {
+        grid-column: 1;
+        font-size: 1.1rem;
+        margin: 0 auto;
+    }
+
+    .start-btn {
+        grid-column: 1;
+        justify-self: center;
+        font-size: 1rem;
+        padding: 14px 25px;
+    }
+
+    /* Profile Image */
+
+    .logo {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+    }
+
+    .logo img {
+        width: 100%;
+        max-width: 350px;
+        height: 260px;
+        border-radius: 18px;
+    }
+
+    /* About Section */
+
+    .about {
+        padding: 30px 18px;
+    }
+
+    .about h2 {
+        font-size: 2rem;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .about-text {
+        width: 100%;
+        text-align: center;
+        font-size: 1rem;
+    }
+
+    /* Skills Section */
+
+    .skills {
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 18px;
+    }
+
+    .skills h3 {
+        font-size: 1.6rem;
+    }
+
+    .skills-container {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .skills-container span {
+        padding: 9px 15px;
+        font-size: 14px;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 25px 15px;
+        font-size: 0.95rem;
+    }
+}
+
+/* Small Mobile Screens */
+
+@media (max-width: 360px) {
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    main {
+        padding: 28px 16px;
+    }
+
+    main > h1 {
+        font-size: 2.4rem;
+    }
+
+    .logo img {
+        height: 220px;
     }
 }
